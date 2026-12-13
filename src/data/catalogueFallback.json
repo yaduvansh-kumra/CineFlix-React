@@ -1,0 +1,1329 @@
+{
+  "movies": {
+    "Interstellar": {
+      "title": "Interstellar",
+      "year": "2014",
+      "match": "98% Match",
+      "rating": "★ 8.7",
+      "age": "U/A 13+",
+      "duration": "2h 49m",
+      "quality": "4K",
+      "genres": [
+        "Sci-Fi",
+        "Adventure",
+        "Drama"
+      ],
+      "director": "Christopher Nolan",
+      "cast": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Jessica Chastain",
+        "Michael Caine"
+      ],
+      "description": "When Earth becomes uninhabitable, a former NASA pilot joins a mission through a newly discovered wormhole. The crew must find a planet capable of becoming humanity's new home before time runs out.",
+      "poster": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1600&q=80",
+      "category": "sci-fi adventure drama"
+    },
+    "Neon Horizon": {
+      "title": "Neon Horizon",
+      "year": "2024",
+      "match": "97% Match",
+      "rating": "★ 8.5",
+      "age": "A",
+      "duration": "2h 15m",
+      "quality": "4K",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Cyberpunk"
+      ],
+      "director": "Elena Vance",
+      "cast": [
+        "Alex Rivera",
+        "Mia Zhang",
+        "David Sterling"
+      ],
+      "description": "In a neon-drenched megacity controlled by mega-corporations, an augmented rogue mercenary uncovers a secret AI that has the power to rewrite human consciousness.",
+      "poster": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80",
+      "category": "action sci-fi cyberpunk"
+    },
+    "The Last Signal": {
+      "title": "The Last Signal",
+      "year": "2023",
+      "match": "95% Match",
+      "rating": "★ 8.4",
+      "age": "U/A 13+",
+      "duration": "1h 58m",
+      "quality": "HD",
+      "genres": [
+        "Mystery",
+        "Sci-Fi",
+        "Drama"
+      ],
+      "director": "Marcus Webb",
+      "cast": [
+        "Sarah Jenkins",
+        "Thomas Cole",
+        "Liam Vance"
+      ],
+      "description": "A deep-space listening station intercepts a mysterious rhythmic signal originating from the dark side of Neptune, sparking a race against an unknown celestial entity.",
+      "poster": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1600&q=80",
+      "category": "tv sci-fi drama"
+    },
+    "Shadow Protocol": {
+      "title": "Shadow Protocol",
+      "year": "2024",
+      "match": "96% Match",
+      "rating": "★ 8.8",
+      "age": "U/A 16+",
+      "duration": "2h 08m",
+      "quality": "4K",
+      "genres": [
+        "Action",
+        "Spy",
+        "Thriller"
+      ],
+      "director": "Kenji Sato",
+      "cast": [
+        "Christian Cross",
+        "Valerie Dupond",
+        "Hassan Tariq"
+      ],
+      "description": "When an elite undercover syndicate is betrayed from the top, a lone operative must use dark network protocols to expose international conspirators.",
+      "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1600&q=80",
+      "category": "action spy thriller"
+    },
+    "Red Orbit": {
+      "title": "Red Orbit",
+      "year": "2023",
+      "match": "93% Match",
+      "rating": "★ 8.2",
+      "age": "U/A 13+",
+      "duration": "2h 20m",
+      "quality": "HD",
+      "genres": [
+        "Sci-Fi",
+        "Space",
+        "Adventure"
+      ],
+      "director": "Julian Bennett",
+      "cast": [
+        "Ethan Hawke",
+        "Clara Oswald",
+        "Raymond Bell"
+      ],
+      "description": "The first manned expedition to colonize Mars encounters severe geomagnetic storms and a subterranean alien geological structure that defies known physics.",
+      "poster": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1600&q=80",
+      "category": "sci-fi adventure action"
+    },
+    "Quantum Realm": {
+      "title": "Quantum Realm",
+      "year": "2024",
+      "match": "94% Match",
+      "rating": "★ 8.6",
+      "age": "U/A 13+",
+      "duration": "2h 12m",
+      "quality": "4K",
+      "genres": [
+        "Sci-Fi",
+        "Quantum",
+        "Action"
+      ],
+      "director": "Sophie Laurent",
+      "cast": [
+        "Lucas Gray",
+        "Emma Watson",
+        "Zack Chen"
+      ],
+      "description": "A team of theoretical physicists accidentally open a stable subatomic portal into a multi-layered dimension where time flows in multiple directions simultaneously.",
+      "poster": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1507499739999-097706ad8914?auto=format&fit=crop&w=1600&q=80",
+      "category": "sci-fi action mystery"
+    },
+    "Dark Velocity": {
+      "title": "Dark Velocity",
+      "year": "2024",
+      "match": "92% Match",
+      "rating": "★ 8.1",
+      "age": "U/A 16+",
+      "duration": "1h 52m",
+      "quality": "4K",
+      "genres": [
+        "Action",
+        "Racing",
+        "Crime"
+      ],
+      "director": "Dominic Thorne",
+      "cast": [
+        "Leo Vance",
+        "Carlos Mendez",
+        "Kira Knight"
+      ],
+      "description": "In the underground midnight street circuits of Tokyo and Berlin, high-tech hypercars tuned with experimental jet engines race for extreme stakes.",
+      "poster": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80",
+      "category": "action racing thriller"
+    },
+    "Dragon Blade": {
+      "title": "Dragon Blade",
+      "year": "2023",
+      "match": "91% Match",
+      "rating": "★ 8.3",
+      "age": "U/A 16+",
+      "duration": "2h 30m",
+      "quality": "HD",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Epic"
+      ],
+      "director": "Chen Wei",
+      "cast": [
+        "Li Jun",
+        "Zhang Wei",
+        "Aiko Tanaka"
+      ],
+      "description": "An ancient warrior awakens after a thousand years of slumber to defend the imperial dynasty against dark mythical hordes unleashed from the underworld.",
+      "poster": "https://images.unsplash.com/photo-1514533450685-4493e01d1fdc?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1533613220915-609f661a6fe1?auto=format&fit=crop&w=1600&q=80",
+      "category": "fantasy action epic"
+    },
+    "Mind Hunter": {
+      "title": "Mind Hunter",
+      "year": "2024",
+      "match": "96% Match",
+      "rating": "★ 8.9",
+      "age": "A 18+",
+      "duration": "2h 05m",
+      "quality": "4K",
+      "genres": [
+        "Crime",
+        "Psychological",
+        "Mystery"
+      ],
+      "director": "David Fincher",
+      "cast": [
+        "Jonathan Ross",
+        "Holt McCallany",
+        "Anna Torv"
+      ],
+      "description": "An elite squad of criminal profilers uses cutting-edge behavioral psychology and neurolinguistics to hunt the world's most cunning serial minds.",
+      "poster": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1477959858617-67f30bc75b82?auto=format&fit=crop&w=1600&q=80",
+      "category": "tv crime psychological"
+    },
+    "Midnight Sun": {
+      "title": "Midnight Sun",
+      "year": "2023",
+      "match": "90% Match",
+      "rating": "★ 8.0",
+      "age": "U/A 13+",
+      "duration": "2h 02m",
+      "quality": "HD",
+      "genres": [
+        "Drama",
+        "Nordic Noir",
+        "Thriller"
+      ],
+      "director": "Astrid Lind",
+      "cast": [
+        "Freja Lind",
+        "Lars Mikkelsen",
+        "Kari Nygard"
+      ],
+      "description": "Set in northern Scandinavia where the sun never sets during summer, an eerie homicide unravels long-buried secret conspiracies within an isolated arctic community.",
+      "poster": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1600&q=80",
+      "category": "tv drama thriller noir"
+    },
+    "Stranger Echoes": {
+      "title": "Stranger Echoes",
+      "year": "2024",
+      "match": "98% Match",
+      "rating": "★ 8.9",
+      "age": "U/A 16+",
+      "duration": "1 Season",
+      "quality": "4K",
+      "genres": [
+        "Supernatural",
+        "Sci-Fi",
+        "Mystery"
+      ],
+      "director": "The Ross Brothers",
+      "cast": [
+        "Millie Brown",
+        "Finn Wolf",
+        "David Harbour"
+      ],
+      "description": "When a boy vanishes into thin air in an 80s small town, friends and family uncover secret military experiments, terrifying supernatural frequencies, and a strange girl with telekinesis.",
+      "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80",
+      "category": "tv sci-fi supernatural"
+    },
+    "City of Echoes": {
+      "title": "City of Echoes",
+      "year": "2024",
+      "match": "95% Match",
+      "rating": "★ 8.5",
+      "age": "U/A 16+",
+      "duration": "2 Seasons",
+      "quality": "HD",
+      "genres": [
+        "Mystery",
+        "Cyberpunk",
+        "Drama"
+      ],
+      "director": "Nia DaCosta",
+      "cast": [
+        "Zendaya",
+        "John Boyega",
+        "Gemma Chan"
+      ],
+      "description": "In a futuristic metropolis where memories are recorded and traded as currency, a detective investigates a murder case where the victim's memory chip has been wiped clean.",
+      "poster": "https://images.unsplash.com/photo-1477959858617-67f30bc75b82?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1477959858617-67f30bc75b82?auto=format&fit=crop&w=1600&q=80",
+      "category": "tv mystery drama cyberpunk"
+    },
+    "Ghost in the Void": {
+      "title": "Ghost in the Void",
+      "year": "2024",
+      "match": "94% Match",
+      "rating": "★ 8.4",
+      "age": "U/A 16+",
+      "duration": "1h 45m",
+      "quality": "HD",
+      "genres": [
+        "Anime",
+        "Sci-Fi",
+        "Action"
+      ],
+      "director": "Mamoru Oshii",
+      "cast": [
+        "Atsuko Tanaka",
+        "Akio Otsuka",
+        "Koichi Yamadera"
+      ],
+      "description": "In 2060, a cyborg federal agent hunts an elusive hacker known as The Puppet Master, leading to deep philosophical questions about human souls in artificial shells.",
+      "poster": "https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1600&q=80",
+      "category": "tv anime sci-fi action"
+    },
+    "Arcane Legacy": {
+      "title": "Arcane Legacy",
+      "year": "2024",
+      "match": "99% Match",
+      "rating": "★ 9.1",
+      "age": "U/A 16+",
+      "duration": "2 Seasons",
+      "quality": "4K",
+      "genres": [
+        "Animation",
+        "Steampunk",
+        "Fantasy"
+      ],
+      "director": "Pascal Charrue",
+      "cast": [
+        "Hailee Steinfeld",
+        "Ella Purnell",
+        "Kevin Alejandro"
+      ],
+      "description": "Set in the utopian region of Piltover and the oppressed underground of Zaun, the story follows the origins of two iconic champions and the power that will tear them apart.",
+      "poster": "https://images.unsplash.com/photo-1514533450685-4493e01d1fdc?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1514533450685-4493e01d1fdc?auto=format&fit=crop&w=1600&q=80",
+      "category": "tv animation fantasy steampunk"
+    },
+    "The Witcher's Oath": {
+      "title": "The Witcher's Oath",
+      "year": "2023",
+      "match": "96% Match",
+      "rating": "★ 8.7",
+      "age": "A 18+",
+      "duration": "3 Seasons",
+      "quality": "4K",
+      "genres": [
+        "Dark Fantasy",
+        "Action",
+        "Adventure"
+      ],
+      "director": "Lauren Schmidt",
+      "cast": [
+        "Henry Cavill",
+        "Anya Chalotra",
+        "Freya Allan"
+      ],
+      "description": "Geralt of Rivia, a solitary monster hunter, struggles to find his place in a world where people often prove more wicked than beasts.",
+      "poster": "https://images.unsplash.com/photo-1533613220915-609f661a6fe1?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1533613220915-609f661a6fe1?auto=format&fit=crop&w=1600&q=80",
+      "category": "fantasy action adventure"
+    },
+    "Chrono Rift": {
+      "title": "Chrono Rift",
+      "year": "2024",
+      "match": "97% Match",
+      "rating": "★ 8.8",
+      "age": "U/A 16+",
+      "duration": "2h 18m",
+      "quality": "4K",
+      "genres": [
+        "Time Travel",
+        "Sci-Fi",
+        "Action"
+      ],
+      "director": "James Cameron",
+      "cast": [
+        "Sam Worthington",
+        "Zoe Saldana",
+        "Sigourney Weaver"
+      ],
+      "description": "A time-traveling strike team is sent back 500 years into humanity's past to stop a rogue temporal anomaly from wiping out the modern galaxy.",
+      "poster": "https://images.unsplash.com/photo-1507499739999-097706ad8914?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1507499739999-097706ad8914?auto=format&fit=crop&w=1600&q=80",
+      "category": "action sci-fi time-travel"
+    },
+    "Rebel Station": {
+      "title": "Rebel Station",
+      "year": "2024",
+      "match": "93% Match",
+      "rating": "★ 8.3",
+      "age": "U/A 13+",
+      "duration": "2h 00m",
+      "quality": "HD",
+      "genres": [
+        "Space",
+        "Action"
+      ],
+      "director": "CineFlix Studios",
+      "cast": [],
+      "description": "Discover Rebel Station, available to stream on CineFlix.",
+      "poster": "https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?auto=format&fit=crop&w=600&q=80",
+      "category": "action space sci-fi"
+    },
+    "Apex Predator": {
+      "title": "Apex Predator",
+      "year": "2024",
+      "match": "92% Match",
+      "rating": "★ 8.1",
+      "age": "A 18+",
+      "duration": "2h 00m",
+      "quality": "HD",
+      "genres": [
+        "Survival",
+        "Thriller"
+      ],
+      "director": "CineFlix Studios",
+      "cast": [],
+      "description": "Discover Apex Predator, available to stream on CineFlix.",
+      "poster": "https://images.unsplash.com/photo-1564349683136-77e08dba1ef6?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1564349683136-77e08dba1ef6?auto=format&fit=crop&w=600&q=80",
+      "category": "thriller survival action"
+    },
+    "Ocean Deep": {
+      "title": "Ocean Deep",
+      "year": "2024",
+      "match": "91% Match",
+      "rating": "★ 8.2",
+      "age": "All",
+      "duration": "2h 00m",
+      "quality": "4K",
+      "genres": [
+        "Docuseries",
+        "Nature"
+      ],
+      "director": "CineFlix Studios",
+      "cast": [],
+      "description": "Discover Ocean Deep, available to stream on CineFlix.",
+      "poster": "https://images.unsplash.com/photo-1682687220063-4742bd7fd538?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1682687220063-4742bd7fd538?auto=format&fit=crop&w=600&q=80",
+      "category": "tv nature documentary"
+    },
+    "The Blackout": {
+      "title": "The Blackout",
+      "year": "2024",
+      "match": "96% Match",
+      "rating": "",
+      "age": "A",
+      "duration": "2h 00m",
+      "quality": "HD",
+      "genres": [
+        "Trending",
+        "Horror"
+      ],
+      "director": "CineFlix Studios",
+      "cast": [],
+      "description": "Discover The Blackout, available to stream on CineFlix.",
+      "poster": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+      "category": "new popular trending horror thriller"
+    },
+    "Afterlight": {
+      "title": "Afterlight",
+      "year": "2024",
+      "match": "92% Match",
+      "rating": "",
+      "age": "U/A 13+",
+      "duration": "2h 00m",
+      "quality": "HD",
+      "genres": [
+        "Popular",
+        "Fantasy"
+      ],
+      "director": "CineFlix Studios",
+      "cast": [],
+      "description": "Discover Afterlight, available to stream on CineFlix.",
+      "poster": "https://images.unsplash.com/photo-1533613220915-609f661a6fe1?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1533613220915-609f661a6fe1?auto=format&fit=crop&w=600&q=80",
+      "category": "new popular fantasy drama"
+    },
+    "Midnight Run": {
+      "title": "Midnight Run",
+      "year": "2024",
+      "match": "93% Match",
+      "rating": "",
+      "age": "A",
+      "duration": "2h 00m",
+      "quality": "HD",
+      "genres": [
+        "Popular",
+        "Crime"
+      ],
+      "director": "CineFlix Studios",
+      "cast": [],
+      "description": "Discover Midnight Run, available to stream on CineFlix.",
+      "poster": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=600&q=80",
+      "category": "new popular crime action"
+    }
+  },
+  "collections": {
+    "trending": [
+      {
+        "title": "Interstellar",
+        "poster": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80",
+        "rank": "1"
+      },
+      {
+        "title": "Neon Horizon",
+        "poster": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=600&q=80",
+        "rank": "2"
+      },
+      {
+        "title": "The Last Signal",
+        "poster": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80",
+        "rank": "3"
+      },
+      {
+        "title": "Shadow Protocol",
+        "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80",
+        "rank": "4"
+      },
+      {
+        "title": "Red Orbit",
+        "poster": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=600&q=80",
+        "rank": "5"
+      },
+      {
+        "title": "Quantum Realm",
+        "poster": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80",
+        "rank": "6"
+      },
+      {
+        "title": "Dark Velocity",
+        "poster": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=600&q=80",
+        "rank": "7"
+      },
+      {
+        "title": "Dragon Blade",
+        "poster": "https://images.unsplash.com/photo-1514533450685-4493e01d1fdc?auto=format&fit=crop&w=600&q=80",
+        "rank": "8"
+      },
+      {
+        "title": "Mind Hunter",
+        "poster": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+        "rank": "9"
+      },
+      {
+        "title": "Midnight Sun",
+        "poster": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80",
+        "rank": "10"
+      }
+    ],
+    "homeSections": [
+      {
+        "title": "Action & Adventure Blockbusters",
+        "seeAll": "pages/movies.html",
+        "cards": [
+          {
+            "title": "Neon Horizon",
+            "category": "action sci-fi cyberpunk",
+            "poster": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.5",
+            "match": "97% Match",
+            "age": "A 18+",
+            "quality": "4K",
+            "genres": [
+              "Action",
+              "Cyberpunk"
+            ]
+          },
+          {
+            "title": "Shadow Protocol",
+            "category": "action spy thriller",
+            "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.8",
+            "match": "96% Match",
+            "age": "U/A 16+",
+            "quality": "HD",
+            "genres": [
+              "Spy",
+              "Action"
+            ]
+          },
+          {
+            "title": "Dark Velocity",
+            "category": "action racing thriller",
+            "poster": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.1",
+            "match": "92% Match",
+            "age": "U/A 16+",
+            "quality": "4K",
+            "genres": [
+              "Racing",
+              "Action"
+            ]
+          },
+          {
+            "title": "Dragon Blade",
+            "category": "fantasy action epic",
+            "poster": "https://images.unsplash.com/photo-1514533450685-4493e01d1fdc?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.3",
+            "match": "91% Match",
+            "age": "U/A 16+",
+            "quality": "HD",
+            "genres": [
+              "Fantasy",
+              "Action"
+            ]
+          },
+          {
+            "title": "Chrono Rift",
+            "category": "action sci-fi time-travel",
+            "poster": "https://images.unsplash.com/photo-1507499739999-097706ad8914?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.8",
+            "match": "97% Match",
+            "age": "U/A 16+",
+            "quality": "4K",
+            "genres": [
+              "Time Travel",
+              "Action"
+            ]
+          },
+          {
+            "title": "Rebel Station",
+            "category": "action space sci-fi",
+            "poster": "https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.3",
+            "match": "93% Match",
+            "age": "U/A 13+",
+            "quality": "HD",
+            "genres": [
+              "Space",
+              "Action"
+            ]
+          },
+          {
+            "title": "Apex Predator",
+            "category": "thriller survival action",
+            "poster": "https://images.unsplash.com/photo-1564349683136-77e08dba1ef6?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.1",
+            "match": "92% Match",
+            "age": "A 18+",
+            "quality": "HD",
+            "genres": [
+              "Survival",
+              "Thriller"
+            ]
+          },
+          {
+            "title": "The Witcher's Oath",
+            "category": "fantasy action adventure",
+            "poster": "https://images.unsplash.com/photo-1533613220915-609f661a6fe1?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.7",
+            "match": "96% Match",
+            "age": "A 18+",
+            "quality": "4K",
+            "genres": [
+              "Dark Fantasy",
+              "Action"
+            ]
+          },
+          {
+            "title": "Red Orbit",
+            "category": "sci-fi adventure action",
+            "poster": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.2",
+            "match": "93% Match",
+            "age": "U/A 13+",
+            "quality": "HD",
+            "genres": [
+              "Mars",
+              "Adventure"
+            ]
+          },
+          {
+            "title": "Quantum Realm",
+            "category": "sci-fi action mystery",
+            "poster": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.6",
+            "match": "94% Match",
+            "age": "U/A 13+",
+            "quality": "4K",
+            "genres": [
+              "Quantum",
+              "Sci-Fi"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular TV Shows & Series",
+        "seeAll": "pages/tv-shows.html",
+        "cards": [
+          {
+            "title": "Stranger Echoes",
+            "category": "tv sci-fi supernatural",
+            "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.9",
+            "match": "98% Match",
+            "age": "U/A 16+",
+            "quality": "4K",
+            "genres": [
+              "Supernatural",
+              "Sci-Fi"
+            ]
+          },
+          {
+            "title": "City of Echoes",
+            "category": "tv mystery drama cyberpunk",
+            "poster": "https://images.unsplash.com/photo-1477959858617-67f30bc75b82?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.5",
+            "match": "95% Match",
+            "age": "U/A 16+",
+            "quality": "HD",
+            "genres": [
+              "Mystery",
+              "Drama"
+            ]
+          },
+          {
+            "title": "Arcane Legacy",
+            "category": "tv animation fantasy steampunk",
+            "poster": "https://images.unsplash.com/photo-1514533450685-4493e01d1fdc?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 9.1",
+            "match": "99% Match",
+            "age": "U/A 16+",
+            "quality": "4K",
+            "genres": [
+              "Animation",
+              "Steampunk"
+            ]
+          },
+          {
+            "title": "The Last Signal",
+            "category": "tv sci-fi drama",
+            "poster": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.4",
+            "match": "95% Match",
+            "age": "U/A 13+",
+            "quality": "HD",
+            "genres": [
+              "Sci-Fi",
+              "Drama"
+            ]
+          },
+          {
+            "title": "Mind Hunter",
+            "category": "tv crime psychological",
+            "poster": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.9",
+            "match": "96% Match",
+            "age": "A 18+",
+            "quality": "4K",
+            "genres": [
+              "Crime",
+              "Psychological"
+            ]
+          },
+          {
+            "title": "Ghost in the Void",
+            "category": "tv anime sci-fi action",
+            "poster": "https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.4",
+            "match": "94% Match",
+            "age": "U/A 16+",
+            "quality": "HD",
+            "genres": [
+              "Anime",
+              "Sci-Fi"
+            ]
+          },
+          {
+            "title": "Ocean Deep",
+            "category": "tv nature documentary",
+            "poster": "https://images.unsplash.com/photo-1682687220063-4742bd7fd538?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.2",
+            "match": "91% Match",
+            "age": "All",
+            "quality": "4K",
+            "genres": [
+              "Docuseries",
+              "Nature"
+            ]
+          },
+          {
+            "title": "Midnight Sun",
+            "category": "tv drama thriller noir",
+            "poster": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.0",
+            "match": "90% Match",
+            "age": "U/A 13+",
+            "quality": "HD",
+            "genres": [
+              "Nordic Noir",
+              "Drama"
+            ]
+          },
+          {
+            "title": "Neon Horizon",
+            "category": "tv action cyberpunk",
+            "poster": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.5",
+            "match": "97% Match",
+            "age": "A 18+",
+            "quality": "4K",
+            "genres": [
+              "Sci-Fi",
+              "Action"
+            ]
+          },
+          {
+            "title": "Chrono Rift",
+            "category": "tv time-travel thriller",
+            "poster": "https://images.unsplash.com/photo-1507499739999-097706ad8914?auto=format&fit=crop&w=600&q=80",
+            "rating": "★ 8.8",
+            "match": "97% Match",
+            "age": "U/A 16+",
+            "quality": "4K",
+            "genres": [
+              "Sci-Fi",
+              "Drama"
+            ]
+          }
+        ]
+      }
+    ],
+    "movies": [
+      {
+        "title": "Interstellar",
+        "category": "sci-fi adventure drama",
+        "poster": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.7",
+        "match": "98% Match",
+        "age": "U/A 13+",
+        "quality": "4K",
+        "genres": [
+          "Sci-Fi",
+          "Adventure"
+        ]
+      },
+      {
+        "title": "Neon Horizon",
+        "category": "action sci-fi cyberpunk",
+        "poster": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.5",
+        "match": "97% Match",
+        "age": "A 18+",
+        "quality": "4K",
+        "genres": [
+          "Action",
+          "Cyberpunk"
+        ]
+      },
+      {
+        "title": "Shadow Protocol",
+        "category": "spy action thriller",
+        "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.8",
+        "match": "96% Match",
+        "age": "U/A 16+",
+        "quality": "4K",
+        "genres": [
+          "Spy",
+          "Action"
+        ]
+      },
+      {
+        "title": "Red Orbit",
+        "category": "sci-fi space adventure",
+        "poster": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.2",
+        "match": "93% Match",
+        "age": "U/A 13+",
+        "quality": "HD",
+        "genres": [
+          "Space",
+          "Adventure"
+        ]
+      },
+      {
+        "title": "Quantum Realm",
+        "category": "sci-fi action",
+        "poster": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.6",
+        "match": "94% Match",
+        "age": "U/A 13+",
+        "quality": "4K",
+        "genres": [
+          "Quantum",
+          "Sci-Fi"
+        ]
+      },
+      {
+        "title": "Dark Velocity",
+        "category": "action racing thriller",
+        "poster": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.1",
+        "match": "92% Match",
+        "age": "U/A 16+",
+        "quality": "4K",
+        "genres": [
+          "Racing",
+          "Action"
+        ]
+      },
+      {
+        "title": "Dragon Blade",
+        "category": "fantasy action epic",
+        "poster": "https://images.unsplash.com/photo-1514533450685-4493e01d1fdc?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.3",
+        "match": "91% Match",
+        "age": "U/A 16+",
+        "quality": "HD",
+        "genres": [
+          "Fantasy",
+          "Action"
+        ]
+      },
+      {
+        "title": "Mind Hunter",
+        "category": "crime psychological mystery",
+        "poster": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.9",
+        "match": "96% Match",
+        "age": "A 18+",
+        "quality": "4K",
+        "genres": [
+          "Crime",
+          "Mystery"
+        ]
+      },
+      {
+        "title": "Midnight Sun",
+        "category": "drama thriller noir",
+        "poster": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.0",
+        "match": "90% Match",
+        "age": "U/A 13+",
+        "quality": "HD",
+        "genres": [
+          "Drama",
+          "Thriller"
+        ]
+      },
+      {
+        "title": "Chrono Rift",
+        "category": "sci-fi time-travel action",
+        "poster": "https://images.unsplash.com/photo-1507499739999-097706ad8914?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.8",
+        "match": "97% Match",
+        "age": "U/A 16+",
+        "quality": "4K",
+        "genres": [
+          "Time Travel",
+          "Sci-Fi"
+        ]
+      },
+      {
+        "title": "Ghost in the Void",
+        "category": "anime sci-fi action",
+        "poster": "https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.4",
+        "match": "94% Match",
+        "age": "U/A 16+",
+        "quality": "HD",
+        "genres": [
+          "Anime",
+          "Action"
+        ]
+      },
+      {
+        "title": "Rebel Station",
+        "category": "action space sci-fi",
+        "poster": "https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.3",
+        "match": "93% Match",
+        "age": "U/A 13+",
+        "quality": "HD",
+        "genres": [
+          "Space",
+          "Action"
+        ]
+      }
+    ],
+    "tvShows": [
+      {
+        "title": "Stranger Echoes",
+        "category": "tv sci-fi supernatural",
+        "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.9",
+        "match": "98% Match",
+        "age": "U/A 16+",
+        "quality": "4K",
+        "genres": [
+          "Supernatural",
+          "Sci-Fi"
+        ]
+      },
+      {
+        "title": "City of Echoes",
+        "category": "tv mystery drama cyberpunk",
+        "poster": "https://images.unsplash.com/photo-1477959858617-67f30bc75b82?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.5",
+        "match": "95% Match",
+        "age": "U/A 16+",
+        "quality": "HD",
+        "genres": [
+          "Mystery",
+          "Drama"
+        ]
+      },
+      {
+        "title": "Arcane Legacy",
+        "category": "tv animation fantasy steampunk",
+        "poster": "https://images.unsplash.com/photo-1514533450685-4493e01d1fdc?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 9.1",
+        "match": "99% Match",
+        "age": "U/A 16+",
+        "quality": "4K",
+        "genres": [
+          "Animation",
+          "Fantasy"
+        ]
+      },
+      {
+        "title": "The Last Signal",
+        "category": "tv sci-fi drama mystery",
+        "poster": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.4",
+        "match": "95% Match",
+        "age": "U/A 13+",
+        "quality": "HD",
+        "genres": [
+          "Sci-Fi",
+          "Drama"
+        ]
+      },
+      {
+        "title": "The Witcher's Oath",
+        "category": "tv fantasy action dark",
+        "poster": "https://images.unsplash.com/photo-1533613220915-609f661a6fe1?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.7",
+        "match": "96% Match",
+        "age": "A 18+",
+        "quality": "4K",
+        "genres": [
+          "Dark Fantasy",
+          "Action"
+        ]
+      },
+      {
+        "title": "Mind Hunter",
+        "category": "tv crime psychological thriller",
+        "poster": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.9",
+        "match": "96% Match",
+        "age": "A 18+",
+        "quality": "4K",
+        "genres": [
+          "Crime",
+          "Psychological"
+        ]
+      },
+      {
+        "title": "Ghost in the Void",
+        "category": "tv anime sci-fi action",
+        "poster": "https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.4",
+        "match": "94% Match",
+        "age": "U/A 16+",
+        "quality": "HD",
+        "genres": [
+          "Anime",
+          "Cyberpunk"
+        ]
+      },
+      {
+        "title": "Ocean Deep",
+        "category": "tv nature documentary docuseries",
+        "poster": "https://images.unsplash.com/photo-1682687220063-4742bd7fd538?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.2",
+        "match": "91% Match",
+        "age": "All",
+        "quality": "4K",
+        "genres": [
+          "Docuseries",
+          "Nature"
+        ]
+      }
+    ],
+    "newPopular": [
+      {
+        "title": "Neon Horizon",
+        "category": "new popular trending sci-fi action",
+        "poster": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=600&q=80",
+        "rating": "",
+        "match": "98% Match",
+        "age": "A",
+        "quality": "HD",
+        "genres": [
+          "New Release",
+          "Sci-Fi"
+        ]
+      },
+      {
+        "title": "The Blackout",
+        "category": "new popular trending horror thriller",
+        "poster": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+        "rating": "",
+        "match": "96% Match",
+        "age": "A",
+        "quality": "HD",
+        "genres": [
+          "Trending",
+          "Horror"
+        ]
+      },
+      {
+        "title": "City of Echoes",
+        "category": "new popular trending mystery drama",
+        "poster": "https://images.unsplash.com/photo-1477959858617-67f30bc75b82?auto=format&fit=crop&w=600&q=80",
+        "rating": "",
+        "match": "95% Match",
+        "age": "U/A 16+",
+        "quality": "HD",
+        "genres": [
+          "Trending",
+          "Mystery"
+        ]
+      },
+      {
+        "title": "Shadow Protocol",
+        "category": "new popular action mystery",
+        "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80",
+        "rating": "",
+        "match": "94% Match",
+        "age": "U/A 16+",
+        "quality": "HD",
+        "genres": [
+          "New Release",
+          "Action"
+        ]
+      },
+      {
+        "title": "Red Orbit",
+        "category": "new popular space adventure sci-fi",
+        "poster": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=600&q=80",
+        "rating": "",
+        "match": "91% Match",
+        "age": "U/A 13+",
+        "quality": "HD",
+        "genres": [
+          "New Release",
+          "Adventure"
+        ]
+      },
+      {
+        "title": "Afterlight",
+        "category": "new popular fantasy drama",
+        "poster": "https://images.unsplash.com/photo-1533613220915-609f661a6fe1?auto=format&fit=crop&w=600&q=80",
+        "rating": "",
+        "match": "92% Match",
+        "age": "U/A 13+",
+        "quality": "HD",
+        "genres": [
+          "Popular",
+          "Fantasy"
+        ]
+      },
+      {
+        "title": "Midnight Run",
+        "category": "new popular crime action",
+        "poster": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=600&q=80",
+        "rating": "",
+        "match": "93% Match",
+        "age": "A",
+        "quality": "HD",
+        "genres": [
+          "Popular",
+          "Crime"
+        ]
+      },
+      {
+        "title": "The Last Signal",
+        "category": "new popular drama sci-fi",
+        "poster": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80",
+        "rating": "",
+        "match": "99% Match",
+        "age": "U/A 13+",
+        "quality": "HD",
+        "genres": [
+          "Popular",
+          "Sci-Fi"
+        ]
+      }
+    ],
+    "details": [
+      {
+        "title": "Neon Horizon",
+        "category": "",
+        "poster": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.5",
+        "match": "97% Match",
+        "age": "",
+        "quality": "4K",
+        "genres": []
+      },
+      {
+        "title": "The Last Signal",
+        "category": "",
+        "poster": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.4",
+        "match": "95% Match",
+        "age": "",
+        "quality": "HD",
+        "genres": []
+      },
+      {
+        "title": "Shadow Protocol",
+        "category": "",
+        "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.8",
+        "match": "96% Match",
+        "age": "",
+        "quality": "4K",
+        "genres": []
+      },
+      {
+        "title": "Red Orbit",
+        "category": "",
+        "poster": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.2",
+        "match": "93% Match",
+        "age": "",
+        "quality": "HD",
+        "genres": []
+      },
+      {
+        "title": "Quantum Realm",
+        "category": "",
+        "poster": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.6",
+        "match": "94% Match",
+        "age": "",
+        "quality": "4K",
+        "genres": []
+      },
+      {
+        "title": "Dark Velocity",
+        "category": "",
+        "poster": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.1",
+        "match": "92% Match",
+        "age": "",
+        "quality": "4K",
+        "genres": []
+      },
+      {
+        "title": "Dragon Blade",
+        "category": "",
+        "poster": "https://images.unsplash.com/photo-1514533450685-4493e01d1fdc?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.3",
+        "match": "91% Match",
+        "age": "",
+        "quality": "HD",
+        "genres": []
+      },
+      {
+        "title": "Mind Hunter",
+        "category": "",
+        "poster": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.9",
+        "match": "96% Match",
+        "age": "",
+        "quality": "4K",
+        "genres": []
+      },
+      {
+        "title": "Chrono Rift",
+        "category": "",
+        "poster": "https://images.unsplash.com/photo-1507499739999-097706ad8914?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.8",
+        "match": "97% Match",
+        "age": "",
+        "quality": "4K",
+        "genres": []
+      },
+      {
+        "title": "The Witcher's Oath",
+        "category": "",
+        "poster": "https://images.unsplash.com/photo-1533613220915-609f661a6fe1?auto=format&fit=crop&w=600&q=80",
+        "rating": "★ 8.7",
+        "match": "96% Match",
+        "age": "",
+        "quality": "4K",
+        "genres": []
+      }
+    ],
+    "continueWatching": [
+      {
+        "title": "Interstellar",
+        "poster": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=600&q=80",
+        "caption": "Interstellar • 1h 45m left",
+        "progress": "62%"
+      },
+      {
+        "title": "Neon Horizon",
+        "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80",
+        "caption": "Neon Horizon • S1:E4",
+        "progress": "40%"
+      },
+      {
+        "title": "Shadow Protocol",
+        "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=80",
+        "caption": "Shadow Protocol • 45m left",
+        "progress": "80%"
+      },
+      {
+        "title": "The Last Signal",
+        "poster": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=80",
+        "caption": "The Last Signal • S1:E2",
+        "progress": "25%"
+      }
+    ]
+  }
+}
