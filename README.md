@@ -1,4 +1,4 @@
-# CineFlix — React + Vite Edition
+# CineFlix — React + Vite Edition  Link: https://cineflixreact.netlify.app/
 
 A React 19 + Vite 8 conversion of the original CineFlix HTML/CSS/JavaScript streaming frontend.
 
