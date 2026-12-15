@@ -199,3 +199,118 @@
   transform: translateY(0);
   visibility: visible;
 }
+
+
+/* TMDB API integration */
+.tmdb-api-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 1.5rem 4% 1rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 7px;
+  background: var(--elevated-bg);
+  color: var(--text-color);
+}
+
+.tmdb-api-status p {
+  margin: 0.35rem 0 0;
+  font-size: 0.88rem;
+}
+
+.tmdb-api-status small {
+  display: block;
+  margin-top: 0.3rem;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.tmdb-api-label {
+  color: var(--primary-color);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.tmdb-api-error {
+  border-left-color: #d99b49;
+}
+
+.tmdb-retry-button {
+  flex: none;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  padding: 0.55rem 0.85rem;
+  background: transparent;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+.tmdb-retry-button:hover {
+  border-color: var(--primary-color);
+}
+
+.tmdb-inline-credit {
+  margin: -0.35rem 4% 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+}
+
+.tmdb-inline-credit a,
+.tmdb-credits a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.release-year {
+  display: inline-block;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+}
+
+.tmdb-detail-status,
+.tmdb-detail-error {
+  margin: 0.5rem 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.tmdb-detail-error {
+  color: #e8b66e;
+}
+
+.tmdb-credits {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 1.4rem;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.tmdb-credits p {
+  margin: 0;
+}
+
+.tmdb-wordmark {
+  color: #6db6e5 !important;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-decoration: none !important;
+}
+
+@media (max-width: 600px) {
+  .tmdb-api-status {
+    align-items: flex-start;
+    margin-right: 5%;
+    margin-left: 5%;
+  }
+
+  .tmdb-credits {
+    align-items: flex-start;
+  }
+}

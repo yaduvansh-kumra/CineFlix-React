@@ -1,6 +1,8 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useApp } from '../context/AppContext';
+import { getMovieDetails } from '../services/tmdb';
+import { updateSavedTmdbMetadata } from '../services/tmdbStorage';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import MovieRow from '../components/MovieRow';
@@ -17,7 +19,42 @@ export default function Details({ catalogue }) {
   const [searchParams] = useSearchParams();
   const { myList, toggleMyList } = useApp();
   const title = searchParams.get('title') || 'Interstellar';
-  const movie = catalogue.movies[title] || { ...DEFAULT_MOVIE, title };
+  const tmdbId = searchParams.get('tmdbId');
+  const [tmdbMovie, setTmdbMovie] = useState(null);
+  const [tmdbError, setTmdbError] = useState('');
+  const [tmdbLoading, setTmdbLoading] = useState(Boolean(tmdbId));
+
+  useEffect(() => {
+    let isActive = true;
+
+    if (!tmdbId) {
+      setTmdbMovie(null);
+      setTmdbError('');
+      setTmdbLoading(false);
+      return undefined;
+    }
+
+    setTmdbLoading(true);
+    setTmdbError('');
+
+    getMovieDetails(tmdbId)
+      .then((data) => {
+        if (isActive) setTmdbMovie(data);
+      })
+      .catch((error) => {
+        if (isActive) {
+          setTmdbMovie(null);
+          setTmdbError(error.message || 'Unable to load movie details from TMDB.');
+        }
+      })
+      .finally(() => {
+        if (isActive) setTmdbLoading(false);
+      });
+
+    return () => { isActive = false; };
+  }, [tmdbId]);
+
+  const movie = tmdbMovie || catalogue.movies[title] || { ...DEFAULT_MOVIE, title };
   const saved = myList.includes(movie.title);
 
   const recommendations = useMemo(() => catalogue.collections.details
@@ -25,9 +62,12 @@ export default function Details({ catalogue }) {
     .map((item) => ({ ...(catalogue.movies[item.title] || {}), ...item, ...(catalogue.movies[item.title] || {}) })), [catalogue, movie.title]);
 
   const toggleSaved = () => {
-    if (!toggleMyList(movie.title)) {
+    const succeeded = toggleMyList(movie.title);
+    if (!succeeded) {
       window.alert('CineFlix could not update My List. Please check that Local Storage is enabled.');
+      return;
     }
+    if (movie.tmdbId) updateSavedTmdbMetadata(movie, !saved);
   };
 
   return (
@@ -40,12 +80,14 @@ export default function Details({ catalogue }) {
         </section>
         <section className="details-content">
           <Link to="/" className="back-link">← Back to Home</Link>
-          <p className="hero-kicker">CineFlix Original Spotlight</p>
+          <p className="hero-kicker">{tmdbMovie ? 'Movie data provided by TMDB' : 'CineFlix Original Spotlight'}</p>
           <h1>{movie.title}</h1>
+          {tmdbLoading && <p className="tmdb-detail-status" role="status">Loading live movie details…</p>}
+          {tmdbError && <p className="tmdb-detail-error" role="status">{tmdbError} Showing the local CineFlix details where available.</p>}
           <div className="hero-meta">
             {movie.match && <span className="match-score">{movie.match}</span>}
             {movie.rating && <span className="rating-badge">{movie.rating}</span>}
-            {movie.year && <span>{movie.year}</span>}
+            {(movie.year || movie.releaseYear) && <span>{movie.year || movie.releaseYear}</span>}
             {movie.age && <span className="age-rating">{movie.age}</span>}
             {movie.duration && <span>{movie.duration}</span>}
             {movie.quality && <span className="hd-badge">{movie.quality} Ultra HD</span>}

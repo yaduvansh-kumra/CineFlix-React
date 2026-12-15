@@ -30,7 +30,7 @@ export default function MovieRow({ title, movies, seeAll, variant = 'cards', com
               <span className={`rank${String(movie.rank || index + 1).length > 1 ? ' rank-10' : ''}`}>{movie.rank || index + 1}</span>
               <span className="poster-wrapper"><ImageWithFallback src={movie.poster} alt={`${movie.title} poster`} /></span>
             </Link>
-          )) : movies.map((movie) => <MovieCard key={movie.title} movie={movie} compact={compact} />)}
+          )) : movies.map((movie) => <MovieCard key={movie.tmdbId || movie.title} movie={movie} compact={compact} />)}
         </div>
         <button className="scroll-btn left" type="button" aria-label={`Scroll ${title} left`} onClick={() => scroll(-1)}>‹</button>
         <button className="scroll-btn right" type="button" aria-label={`Scroll ${title} right`} onClick={() => scroll(1)}>›</button>

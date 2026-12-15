@@ -6,6 +6,7 @@ import Footer from '../components/Footer';
 import MovieCard from '../components/MovieCard';
 import SearchEmpty from '../components/SearchEmpty';
 import ImageWithFallback from '../components/ImageWithFallback';
+import { getSavedTmdbMetadata } from '../services/tmdbStorage';
 
 const EXTRA_SAVED_MOVIE = {
   title: 'Paper Moons', year: '2024', match: '88% Match', rating: '', age: 'U', quality: 'HD',
@@ -16,8 +17,10 @@ const EXTRA_SAVED_MOVIE = {
 export default function MyList({ catalogue }) {
   const { myList, searchQuery } = useApp();
   const query = searchQuery.trim().toLowerCase();
-  const savedMovies = useMemo(() => myList.map((title) => {
-    const baseMovie = catalogue.movies[title] || (title === EXTRA_SAVED_MOVIE.title ? EXTRA_SAVED_MOVIE : null);
+  const savedMovies = useMemo(() => {
+    const tmdbMetadata = getSavedTmdbMetadata();
+    return myList.map((title) => {
+    const baseMovie = tmdbMetadata[title] || catalogue.movies[title] || (title === EXTRA_SAVED_MOVIE.title ? EXTRA_SAVED_MOVIE : null);
     if (baseMovie) return { ...baseMovie, title };
     // Keep legacy saved title strings visible even if their catalogue entry was removed.
     return {
@@ -31,7 +34,8 @@ export default function MyList({ catalogue }) {
       category: 'saved title',
       poster: '/assets/images/fallback-poster.svg',
     };
-  }), [catalogue, myList]);
+    });
+  }, [catalogue, myList]);
 
   const filteredMovies = savedMovies.filter((movie) => {
     if (!query) return true;
