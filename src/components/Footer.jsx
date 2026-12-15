@@ -36,6 +36,10 @@ export default function Footer() {
           </ul>
         </div>
       </div>
+      <div className="tmdb-credits" aria-label="TMDB attribution">
+        <a href="https://www.themoviedb.org/" target="_blank" rel="noreferrer" className="tmdb-wordmark">TMDB</a>
+        <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+      </div>
       <p className="copyright">&copy; 2026 CineFlix Demo. All rights reserved.</p>
     </footer>
   );

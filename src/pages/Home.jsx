@@ -6,6 +6,7 @@ import Footer from '../components/Footer';
 import MovieRow from '../components/MovieRow';
 import SearchEmpty from '../components/SearchEmpty';
 import ImageWithFallback from '../components/ImageWithFallback';
+import TmdbPopularSection from '../components/TmdbPopularSection';
 
 function matchesQuery(movie, query) {
   if (!query) return true;
@@ -60,6 +61,8 @@ export default function Home({ catalogue }) {
             </div>
           </div>
         </section>
+
+        <TmdbPopularSection />
 
         <SearchEmpty visible={Boolean(query) && resultCount === 0} />
         {trending.length > 0 && <MovieRow title="Top 10 Trending in CineFlix" movies={trending} seeAll="/new-popular" variant="trending" />}

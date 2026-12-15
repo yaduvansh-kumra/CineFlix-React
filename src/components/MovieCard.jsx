@@ -1,16 +1,21 @@
 import { Link } from 'react-router-dom';
 import { useApp } from '../context/AppContext';
 import ImageWithFallback from './ImageWithFallback';
+import { updateSavedTmdbMetadata } from '../services/tmdbStorage';
 
 export default function MovieCard({ movie, compact = false }) {
   const { myList, toggleMyList } = useApp();
   const title = movie.title;
   const saved = myList.includes(title);
+  const detailsLink = movie.tmdbId
+    ? `/details?tmdbId=${encodeURIComponent(movie.tmdbId)}&title=${encodeURIComponent(title)}`
+    : `/details?title=${encodeURIComponent(title)}`;
 
   const handleToggle = (event) => {
     event.preventDefault();
     event.stopPropagation();
     const succeeded = toggleMyList(title);
+    if (succeeded && movie.tmdbId) updateSavedTmdbMetadata(movie, !saved);
     if (!succeeded) {
       window.alert('CineFlix could not update My List. Please check that Local Storage is enabled.');
     }
@@ -18,14 +23,14 @@ export default function MovieCard({ movie, compact = false }) {
 
   return (
     <article className="media-card" data-title={title} data-category={`${movie.category || ''} ${(movie.genres || []).join(' ')}`.toLowerCase()}>
-      <Link to={`/details?title=${encodeURIComponent(title)}`} className="media-link" aria-label={`View details for ${title}`}>
+      <Link to={detailsLink} className="media-link" aria-label={`View details for ${title}`}>
         <figure className="media-poster">
           {movie.rating && <span className="media-badge-top">{movie.rating}</span>}
           <ImageWithFallback src={movie.poster} alt={`${title} poster`} />
         </figure>
       </Link>
       <div className="media-info">
-        <Link to={`/details?title=${encodeURIComponent(title)}`} className="media-title-link">
+        <Link to={detailsLink} className="media-title-link">
           <h3 className="media-title">{title}</h3>
         </Link>
         <div className="media-meta">

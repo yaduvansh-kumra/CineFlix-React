@@ -87,3 +87,10 @@ The original project referenced `assets/images/hero/interstellar-hero.webp`, but
 | Promise | Catalogue loading uses a Promise chain with `.then()` / `.catch()` and a bundled fallback. Signup/login are also asynchronous because Web Crypto hashing returns Promises. |
 
 Useful files to show during evaluation: `src/context/AppContext.jsx`, `src/App.jsx`, `src/components/MovieCard.jsx`, `src/components/MovieRow.jsx`, `src/pages/Signup.jsx`, `src/pages/Login.jsx`, and `src/pages/Watch.jsx`.
+
+## TMDB REST API integration
+
+This build includes a TMDB-powered popular-movies row on Home and a TMDB movie-details request when a TMDB card is opened. The app makes a batched popular-list request, not one metadata API request per MovieCard. Existing local catalogue content remains the fallback.
+
+See [TMDB_SETUP.md](./TMDB_SETUP.md) for account registration, `.env.local` setup, Netlify configuration, verification, and attribution instructions.
+
